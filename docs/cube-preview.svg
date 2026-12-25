@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" role="img" aria-labelledby="title desc">
+  <title id="title">Neon cube in a digital grid</title>
+  <desc id="desc">An animated cyan and violet isometric cube rotating over a dark perspective grid.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111a30" />
+      <stop offset="1" stop-color="#07151d" />
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9cfaff" />
+      <stop offset="1" stop-color="#25c9d6" />
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#168a9c" />
+      <stop offset="1" stop-color="#14536c" />
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7456ca" />
+      <stop offset="1" stop-color="#352d77" />
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <pattern id="grid" width="34" height="34" patternTransform="skewY(-25) scale(1 1.2)" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#3c7184" stroke-opacity=".27" stroke-width=".8" />
+    </pattern>
+  </defs>
+  <rect width="520" height="250" rx="18" fill="url(#background)" />
+  <path d="M0 142 260 80l260 62v108H0Z" fill="url(#grid)" opacity=".8" />
+  <ellipse cx="260" cy="188" rx="93" ry="20" fill="#14d8e8" opacity=".2" filter="url(#glow)" />
+  <g transform="translate(260 120)" filter="url(#glow)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="12s" repeatCount="indefinite" />
+      <path d="M0-65 76-25 0 15-76-25Z" fill="url(#top)" stroke="#b8ffff" stroke-width="2" />
+      <path d="M-76-25 0 15v86l-76-43Z" fill="url(#left)" stroke="#67e8f2" stroke-width="2" />
+      <path d="M76-25 0 15v86l76-43Z" fill="url(#right)" stroke="#ab8aff" stroke-width="2" />
+      <path d="m-37-45 74 39M-37 2l74 39M-38-1v42m76-80v42" fill="none" stroke="#e4ffff" stroke-opacity=".48" stroke-width="1.4" />
+    </g>
+  </g>
+  <circle cx="83" cy="63" r="2" fill="#82f6ff"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite" /></circle>
+  <circle cx="437" cy="79" r="2.5" fill="#b9a1ff"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite" /></circle>
+  <text x="260" y="226" fill="#d9f8ff" font-family="monospace" font-size="11" letter-spacing="2" text-anchor="middle">CUBE CATCHER / READY</text>
+</svg>
