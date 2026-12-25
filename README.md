@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:10172B,45:30265C,100:063B52&text=duttaranit135-cmyk&fontColor=EAFBFF&fontSize=46&fontAlignY=38&desc=Building%20things%20for%20the%20web%20and%20beyond&descAlignY=58&descSize=17&animation=twinkling" alt="Animated dark cyan and violet profile banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:10172B,45:30265C,100:063B52&text=Ranit Dutta&fontColor=EAFBFF&fontSize=46&fontAlignY=38&desc=Building%20things%20for%20the%20web%20and%20beyond&descAlignY=58&descSize=17&animation=twinkling" alt="Animated dark cyan and violet profile banner" width="100%" />
 </p>
 
 <p align="center">
