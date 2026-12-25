@@ -39,14 +39,6 @@
   <img src="https://streak-stats.demolab.com?user=duttaranit135-cmyk&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
 </p>
 
-## 🐍 Snake Game
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/duttaranit135-cmyk/duttaranit135-cmyk/output/github-snake.svg" alt="A snake animation tracing GitHub contributions" width="100%" />
-</p>
-
-<!-- SNAKE SETUP: Push .github/workflows/snake.yml to the default branch, then run Actions > Generate contribution snake > Run workflow once. -->
-
 ## 🧊 Cube Game
 
 <p align="center">
@@ -85,4 +77,4 @@
   <a href="https://x.com/YOUR_X_HANDLE"><img alt="X" src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
 </p>
 
-<p align="center">🐍 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 🐍<br /><sub>Made with ❤️ and a little bit of code</sub></p>
+<p align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━<br /><sub>Made with ❤️ and a little bit of code</sub></p>
