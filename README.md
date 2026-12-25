@@ -39,23 +39,23 @@
   <img src="https://streak-stats.demolab.com?user=duttaranit135-cmyk&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
 </p>
 
-## 🧊 Cube Game
+## 🦖 Dino Run
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/duttaranit135-cmyk/duttaranit135-cmyk/main/docs/cube-preview.svg" alt="Animated neon isometric cube" width="420" />
+  <img src="https://raw.githubusercontent.com/duttaranit135-cmyk/duttaranit135-cmyk/main/docs/dino-preview.svg" alt="Animated pixel dinosaur running past a cactus" width="520" />
 </p>
 
 <p align="center">
-  <a href="https://duttaranit135-cmyk.github.io/duttaranit135-cmyk/"><img src="https://img.shields.io/badge/%E2%96%B6%20Play%20Cube%20Game-00D9E8?style=for-the-badge&logoColor=07111F" alt="Play Cube Game" /></a>
+  <a href="https://duttaranit135-cmyk.github.io/duttaranit135-cmyk/"><img src="https://img.shields.io/badge/%E2%96%B6%20Play%20Dino%20Run-36C98F?style=for-the-badge&logoColor=07111F" alt="Play Dino Run" /></a>
 </p>
 
 | Feature | Details |
 |:--|:--|
-| 🎮 Controls | Arrow keys, A/D, touch buttons, or tap a lane |
-| 💎 Challenge | Catch cyan cubes and dodge violet hazards |
-| 🚀 Progression | Increasing speed, levels, and a three-life run |
+| 🎮 Controls | Space / ↑ to jump, ↓ to duck, or use touch buttons |
+| 🌵 Challenge | Jump over cacti and duck under flying birds |
+| 🚀 Progression | Endless run that gradually gets faster |
 | 🏅 Personal best | High score saved locally in your browser |
-| 🔊 Sound | Synthesized effects with a toggle |
+| 🔊 Sound | Synthesized jump and crash sounds with a toggle |
 
 ## 🏆 Trophies & Activity Graph
 
