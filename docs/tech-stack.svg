@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">Tech Stack and Tools</title>
+  <desc id="stack-desc">Glassmorphic frame showcasing Ranit Dutta's core languages, AI focus, and developer tools.</desc>
+  <defs>
+    <linearGradient id="bg-s" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D19" />
+      <stop offset="100%" stop-color="#0B1528" />
+    </linearGradient>
+
+    <radialGradient id="glow-s" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="glass-s" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02" />
+    </linearGradient>
+
+    <linearGradient id="border-s" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.40" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.34" />
+    </linearGradient>
+
+    <filter id="blur-s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="22" />
+    </filter>
+
+    <clipPath id="clip-s">
+      <rect x="0" y="0" width="900" height="190" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-s)">
+    <rect width="900" height="190" fill="url(#bg-s)" />
+    <circle cx="450" cy="95" r="170" fill="url(#glow-s)" filter="url(#blur-s)" />
+    <rect x="0.75" y="0.75" width="898.5" height="188.5" rx="20" fill="none" stroke="url(#border-s)" stroke-width="1.4" />
+
+    <!-- Row 1: Core & Languages -->
+    <text x="34" y="42" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+      LANGUAGES &amp; AI
+    </text>
+
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">
+      <rect x="34" y="54" width="144" height="38" rx="12" fill="url(#glass-s)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.1" />
+      <circle cx="56" cy="73" r="4.5" fill="#38BDF8" />
+      <text x="114" y="78" fill="#F8FAFC">Python</text>
+
+      <rect x="194" y="54" width="176" height="38" rx="12" fill="url(#glass-s)" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.1" />
+      <circle cx="216" cy="73" r="4.5" fill="#818CF8" />
+      <text x="290" y="78" fill="#F8FAFC">Generative AI</text>
+
+      <rect x="386" y="54" width="154" height="38" rx="12" fill="url(#glass-s)" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.1" />
+      <circle cx="408" cy="73" r="4.5" fill="#FBBF24" />
+      <text x="470" y="78" fill="#F8FAFC">JavaScript</text>
+
+      <rect x="556" y="54" width="144" height="38" rx="12" fill="url(#glass-s)" stroke="#FB923C" stroke-opacity="0.45" stroke-width="1.1" />
+      <circle cx="578" cy="73" r="4.5" fill="#FB923C" />
+      <text x="635" y="78" fill="#F8FAFC">HTML5</text>
+
+      <rect x="716" y="54" width="150" height="38" rx="12" fill="url(#glass-s)" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.1" />
+      <circle cx="738" cy="73" r="4.5" fill="#60A5FA" />
+      <text x="798" y="78" fill="#F8FAFC">CSS3</text>
+    </g>
+
+    <!-- Row 2: Tools & Platforms -->
+    <text x="34" y="122" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+      TOOLS &amp; WORKFLOW
+    </text>
+
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">
+      <rect x="34" y="134" width="144" height="38" rx="12" fill="url(#glass-s)" stroke="#F97316" stroke-opacity="0.42" stroke-width="1.1" />
+      <circle cx="56" cy="153" r="4.5" fill="#F97316" />
+      <text x="114" y="158" fill="#F8FAFC">Git</text>
+
+      <rect x="194" y="134" width="160" height="38" rx="12" fill="url(#glass-s)" stroke="#E2E8F0" stroke-opacity="0.35" stroke-width="1.1" />
+      <circle cx="216" cy="153" r="4.5" fill="#E2E8F0" />
+      <text x="282" y="158" fill="#F8FAFC">GitHub</text>
+
+      <rect x="370" y="134" width="170" height="38" rx="12" fill="url(#glass-s)" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.1" />
+      <circle cx="392" cy="153" r="4.5" fill="#38BDF8" />
+      <text x="462" y="158" fill="#F8FAFC">VS Code</text>
+
+      <rect x="556" y="134" width="164" height="38" rx="12" fill="url(#glass-s)" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.1" />
+      <circle cx="578" cy="153" r="4.5" fill="#A78BFA" />
+      <text x="646" y="158" fill="#F8FAFC">Antigravity</text>
+
+      <rect x="736" y="134" width="130" height="38" rx="12" fill="url(#glass-s)" stroke="#2DD4BF" stroke-opacity="0.42" stroke-width="1.1" />
+      <circle cx="758" cy="153" r="4.5" fill="#2DD4BF" />
+      <text x="808" y="158" fill="#F8FAFC">LLMs</text>
+    </g>
+  </g>
+</svg>

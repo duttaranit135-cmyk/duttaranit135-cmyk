@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-labelledby="about-title about-desc">
+  <title id="about-title">About Ranit Dutta</title>
+  <desc id="about-desc">Glassmorphic About Me card detailing Ranit Dutta's background, focus, and projects.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D19" />
+      <stop offset="100%" stop-color="#0C1629" />
+    </linearGradient>
+
+    <radialGradient id="glow-l" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-r" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="glass-pane" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.025" />
+    </linearGradient>
+
+    <linearGradient id="border-pane" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35" />
+    </linearGradient>
+
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="22" />
+    </filter>
+
+    <clipPath id="frame-clip">
+      <rect x="0" y="0" width="900" height="240" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <rect width="900" height="240" fill="url(#bg)" />
+    <circle cx="150" cy="40" r="130" fill="url(#glow-l)" filter="url(#blur)" />
+    <circle cx="760" cy="210" r="140" fill="url(#glow-r)" filter="url(#blur)" />
+
+    <!-- Outer Glass Border -->
+    <rect x="0.75" y="0.75" width="898.5" height="238.5" rx="20" fill="none" stroke="url(#border-pane)" stroke-width="1.4" />
+
+    <!-- Left Glass Sub-Card: Identity -->
+    <rect x="24" y="22" width="414" height="196" rx="16" fill="url(#glass-pane)" stroke="url(#border-pane)" stroke-width="1.1" />
+    <line x1="42" y1="23" x2="420" y2="23" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1" />
+
+    <text x="46" y="54" fill="#38BDF8" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+      DEVELOPER PROFILE
+    </text>
+
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">
+      <text x="46" y="88" fill="#94A3B8" font-weight="600">Name</text>
+      <text x="148" y="88" fill="#F8FAFC" font-weight="600">Ranit Dutta</text>
+
+      <text x="46" y="120" fill="#94A3B8" font-weight="600">Location</text>
+      <text x="148" y="120" fill="#E2E8F0">Kolkata, India</text>
+
+      <text x="46" y="152" fill="#94A3B8" font-weight="600">Role</text>
+      <text x="148" y="152" fill="#E2E8F0">Python Developer</text>
+
+      <text x="46" y="184" fill="#94A3B8" font-weight="600">Email</text>
+      <text x="148" y="184" fill="#7DD3FC">duttaranit135@gmail.com</text>
+    </g>
+
+    <!-- Right Glass Sub-Card: Focus -->
+    <rect x="462" y="22" width="414" height="196" rx="16" fill="url(#glass-pane)" stroke="url(#border-pane)" stroke-width="1.1" />
+    <line x1="480" y1="23" x2="858" y2="23" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1" />
+
+    <text x="484" y="54" fill="#A5B4FC" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+      CURRENT FOCUS
+    </text>
+
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">
+      <text x="484" y="88" fill="#94A3B8" font-weight="600">Learning</text>
+      <text x="582" y="88" fill="#F8FAFC">Generative AI, LLMs &amp; Python</text>
+
+      <text x="484" y="120" fill="#94A3B8" font-weight="600">Building</text>
+      <text x="582" y="120" fill="#E2E8F0">AI experiments &amp; web apps</text>
+
+      <text x="484" y="152" fill="#94A3B8" font-weight="600">Featured</text>
+      <text x="582" y="152" fill="#6EE7B7">Dino Run (HTML5 Canvas Game)</text>
+
+      <text x="484" y="184" fill="#94A3B8" font-weight="600">Interests</text>
+      <text x="582" y="184" fill="#E2E8F0">Automation, AI &amp; Browser Games</text>
+    </g>
+  </g>
+</svg>

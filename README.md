@@ -1,80 +1,97 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:10172B,45:30265C,100:063B52&text=Ranit Dutta&fontColor=EAFBFF&fontSize=46&fontAlignY=38&desc=Building%20things%20for%20the%20web%20and%20beyond&descAlignY=58&descSize=17&animation=twinkling" alt="Animated dark cyan and violet profile banner" width="100%" />
+  <img src="docs/banner.svg" alt="Ranit Dutta - Python Developer and Gen AI Explorer glass-frame banner" width="100%" />
+</p>
+
+<h1 align="center">Ranit Dutta</h1>
+
+<p align="center">
+  <sub>Python Developer &nbsp;·&nbsp; Generative AI Learner &nbsp;·&nbsp; Kolkata, India</sub>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=63E6F2&center=true&vCenter=true&width=680&lines=Developer+%7C+Coder+%7C+Game+Lover+%7C+Open+Source+Enthusiast" alt="Developer, Coder, Game Lover, Open Source Enthusiast" />
-</p>
-
-<!-- EDIT: Replace the display name in the banner and personalize the bio and profile links below. -->
-
-## About Me
-
-- Currently learning: **[add a language, tool, or topic]**
-- Building: **[describe a project you're excited about]**
-- Interested in: **[your favorite areas of software and games]**
-- Reach me at: **[your preferred contact or portfolio link]**
-
-## Tech Stack
-
-<p align="center">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img alt="Antigravity" src="https://img.shields.io/badge/Antigravity-6C5CE7?style=for-the-badge&logo=google&logoColor=white" />
-</p>
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=duttaranit135-cmyk&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight&bg_color=0D1117" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duttaranit135-cmyk&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117" alt="Most used programming languages" />
+  <a href="mailto:duttaranit135@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-duttaranit135%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=1E293B" /></a>
+  <a href="https://www.facebook.com/ranit.dutta.3990"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-Ranit%20Dutta-0F172A?style=for-the-badge&logo=facebook&logoColor=60A5FA&labelColor=1E293B" /></a>
+  <a href="https://github.com/duttaranit135-cmyk"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-duttaranit135--cmyk-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=1E293B" /></a>
+  <a href="https://www.linkedin.com/in/ranit-dutta-910368380/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ranit%20Dutta-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=1E293B" /></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=duttaranit135-cmyk&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
+  <img src="docs/glass-divider.svg" alt="" width="100%" />
 </p>
 
-## 🦖 Dino Run
+<h2 align="center">About Me</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/duttaranit135-cmyk/duttaranit135-cmyk/main/docs/dino-preview.svg" alt="Animated pixel dinosaur running past a cactus" width="520" />
+  <img src="docs/about-card.svg" alt="About Ranit Dutta - Developer Profile and Current Focus" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://duttaranit135-cmyk.github.io/duttaranit135-cmyk/"><img src="https://img.shields.io/badge/%E2%96%B6%20Play%20Dino%20Run-36C98F?style=for-the-badge&logoColor=07111F" alt="Play Dino Run" /></a>
-</p>
-
-| Feature | Details |
-|:--|:--|
-| 🎮 Controls | Space / ↑ to jump, ↓ to duck, or use touch buttons |
-| 🌵 Challenge | Jump over cacti and duck under flying birds |
-| 🚀 Progression | Endless run that gradually gets faster |
-| 🏅 Personal best | High score saved locally in your browser |
-| 🔊 Sound | Synthesized jump and crash sounds with a toggle |
-
-## 🏆 Trophies & Activity Graph
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=duttaranit135-cmyk&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies" width="100%" />
+  <img src="docs/tech-stack.svg" alt="Tech Stack - Python, Generative AI, JavaScript, HTML5, CSS3, Git, GitHub, VS Code, Antigravity, LLMs" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=duttaranit135-cmyk&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="GitHub contribution activity graph" width="100%" />
+  <img src="docs/glass-divider.svg" alt="" width="100%" />
 </p>
 
-## Connect With Me
+<h2 align="center">Featured Project · Dino Run</h2>
 
-<!-- EDIT: Replace the LinkedIn, email, and X placeholders with your own links and address. -->
+<table align="center">
+  <tr>
+    <td align="center" width="52%">
+      <a href="https://duttaranit135-cmyk.github.io/duttaranit135-cmyk/">
+        <img src="docs/dino-preview.svg" alt="Animated pixel dinosaur running past a cactus" width="420" />
+      </a>
+    </td>
+    <td valign="middle" width="48%">
+      <h3>🦖 Dino Run</h3>
+      <p>A fast, playable pixel endless runner built with HTML5 Canvas and vanilla JavaScript.</p>
+      <ul>
+        <li><strong>Controls:</strong> <code>Space</code> / <code>↑</code> to jump, <code>↓</code> to duck, plus touch controls</li>
+        <li><strong>Challenge:</strong> Dodge cacti and duck under flying birds as speed ramps up</li>
+        <li><strong>Progress &amp; Audio:</strong> Local high-score storage &amp; synthesized sound effects</li>
+      </ul>
+      <p>
+        <a href="https://duttaranit135-cmyk.github.io/duttaranit135-cmyk/"><img src="https://img.shields.io/badge/Dino%20Run-%E2%96%B6%20Play%20Now-0F172A?style=for-the-badge&labelColor=16875C" alt="Play Dino Run" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <a href="https://github.com/duttaranit135-cmyk"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-duttaranit135--cmyk-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL@example.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://x.com/YOUR_X_HANDLE"><img alt="X" src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <img src="docs/glass-divider.svg" alt="" width="100%" />
 </p>
 
-<p align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━<br /><sub>Made with ❤️ and a little bit of code</sub></p>
+<h2 align="center">GitHub Analytics</h2>
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=duttaranit135-cmyk&show_icons=true&include_all_commits=true&hide_border=false&border_radius=16&bg_color=0B1326&border_color=38BDF8&title_color=7DD3FC&text_color=CBD5E1&icon_color=38BDF8" alt="GitHub statistics" />
+  &nbsp;
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duttaranit135-cmyk&layout=compact&hide_border=false&border_radius=16&bg_color=0B1326&border_color=38BDF8&title_color=7DD3FC&text_color=CBD5E1" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=duttaranit135-cmyk&hide_border=false&border_radius=16&background=0B1326&border=38BDF8&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=7DD3FC&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=duttaranit135-cmyk&hide_border=false&radius=16&bg_color=0B1326&border_color=38BDF8&color=7DD3FC&line=38BDF8&point=BAE6FD&area=true&area_color=38BDF8" alt="GitHub contribution activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="docs/glass-divider.svg" alt="" width="100%" />
+</p>
+
+<h2 align="center">Connect With Me</h2>
+
+<p align="center">
+  <a href="mailto:duttaranit135@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20Hello-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=1E293B" /></a>
+  <a href="https://www.facebook.com/ranit.dutta.3990"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-Connect-0F172A?style=for-the-badge&logo=facebook&logoColor=60A5FA&labelColor=1E293B" /></a>
+  <a href="https://github.com/duttaranit135-cmyk"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=1E293B" /></a>
+  <a href="https://www.linkedin.com/in/ranit-dutta-910368380/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=1E293B" /></a>
+</p>
+
+<p align="center">
+  <sub>Ranit Dutta &nbsp;·&nbsp; Kolkata, India &nbsp;·&nbsp; Built with code &amp; curiosity</sub>
+</p>

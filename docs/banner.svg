@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Ranit Dutta - Python Developer &amp; Gen AI Learner</title>
+  <desc id="banner-desc">Dark glass-frame banner with glowing cyan and indigo aura for Ranit Dutta.</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B16" />
+      <stop offset="50%" stop-color="#0B1326" />
+      <stop offset="100%" stop-color="#071522" />
+    </linearGradient>
+
+    <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.48" />
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-teal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.42" />
+      <stop offset="65%" stop-color="#14B8A6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="45%" stop-color="#E0F2FE" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02" />
+    </linearGradient>
+
+    <linearGradient id="glass-sheen" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="glass-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.62" />
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.30" />
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.38" />
+    </linearGradient>
+
+    <linearGradient id="pill-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="50%" stop-color="#BAE6FD" />
+      <stop offset="100%" stop-color="#C7D2FE" />
+    </linearGradient>
+
+    <filter id="blur-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24" />
+    </filter>
+
+    <clipPath id="outer-clip">
+      <rect x="0" y="0" width="900" height="260" rx="22" />
+    </clipPath>
+
+    <clipPath id="card-clip">
+      <rect x="44" y="28" width="812" height="204" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#outer-clip)">
+    <!-- Deep Background -->
+    <rect width="900" height="260" fill="url(#bg-grad)" />
+
+    <!-- Subtle Dot Grid -->
+    <g fill="#94A3B8" fill-opacity="0.10">
+      <circle cx="40" cy="34" r="1" /><circle cx="80" cy="34" r="1" /><circle cx="120" cy="34" r="1" />
+      <circle cx="780" cy="34" r="1" /><circle cx="820" cy="34" r="1" /><circle cx="860" cy="34" r="1" />
+      <circle cx="40" cy="226" r="1" /><circle cx="80" cy="226" r="1" /><circle cx="820" cy="226" r="1" />
+      <circle cx="860" cy="226" r="1" />
+    </g>
+
+    <!-- Glowing Aurora Orbs behind Glass -->
+    <circle cx="170" cy="65" r="145" fill="url(#orb-cyan)" filter="url(#blur-soft)">
+      <animate attributeName="cx" values="170;210;170" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="745" cy="195" r="155" fill="url(#orb-violet)" filter="url(#blur-soft)">
+      <animate attributeName="cy" values="195;165;195" dur="12s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="520" cy="55" r="115" fill="url(#orb-teal)" filter="url(#blur-soft)">
+      <animate attributeName="cx" values="520;480;520" dur="11s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Outer Frame Border -->
+    <rect x="0.75" y="0.75" width="898.5" height="258.5" rx="22" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5" />
+
+    <!-- Main Frosted Glass Frame -->
+    <g clip-path="url(#card-clip)">
+      <rect x="44" y="28" width="812" height="204" rx="20" fill="url(#glass-fill)" />
+      <!-- Specular Sheen -->
+      <polygon points="44,28 520,28 320,232 44,232" fill="url(#glass-sheen)" />
+      <!-- Top Inner Highlight Line -->
+      <line x1="68" y1="29.5" x2="832" y2="29.5" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1" />
+    </g>
+
+    <!-- Glass Card Border -->
+    <rect x="44" y="28" width="812" height="204" rx="20" fill="none" stroke="url(#glass-border)" stroke-width="1.4" />
+
+    <!-- Top Glass Bar (Window Dots + Location Pill) -->
+    <circle cx="74" cy="54" r="4.5" fill="#F87171" fill-opacity="0.85" />
+    <circle cx="90" cy="54" r="4.5" fill="#FBBF24" fill-opacity="0.85" />
+    <circle cx="106" cy="54" r="4.5" fill="#34D399" fill-opacity="0.85" />
+
+    <text x="128" y="58" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11" letter-spacing="1.2">
+      ~/duttaranit135-cmyk
+    </text>
+
+    <!-- Top-Right Glass Badge -->
+    <rect x="676" y="42" width="156" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.07" stroke="url(#pill-border)" stroke-width="1" />
+    <circle cx="692" cy="54" r="3.5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="703" y="58" fill="#E2E8F0" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.4">
+      KOLKATA, INDIA
+    </text>
+
+    <!-- Center Hero Content -->
+    <text x="450" y="108" text-anchor="middle" fill="url(#title-grad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0.6">
+      Python Developer &amp; Gen AI Explorer
+    </text>
+
+    <text x="450" y="140" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0.3">
+      Building clean Python tools, AI experiments, and interactive web experiences
+    </text>
+
+    <!-- Bottom Glass Tech Pills inside Banner -->
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" text-anchor="middle">
+      <rect x="196" y="168" width="108" height="30" rx="15" fill="#38BDF8" fill-opacity="0.11" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1" />
+      <text x="250" y="187" fill="#E0F2FE">Python</text>
+
+      <rect x="318" y="168" width="134" height="30" rx="15" fill="#818CF8" fill-opacity="0.11" stroke="#818CF8" stroke-opacity="0.42" stroke-width="1" />
+      <text x="385" y="187" fill="#E0E7FF">Generative AI</text>
+
+      <rect x="466" y="168" width="114" height="30" rx="15" fill="#2DD4BF" fill-opacity="0.11" stroke="#2DD4BF" stroke-opacity="0.42" stroke-width="1" />
+      <text x="523" y="187" fill="#CCFBF1">Web &amp; Games</text>
+
+      <rect x="594" y="168" width="110" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1" />
+      <text x="649" y="187" fill="#E2E8F0">Open Source</text>
+    </g>
+  </g>
+</svg>
