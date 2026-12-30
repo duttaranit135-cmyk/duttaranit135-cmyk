@@ -28,7 +28,7 @@
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="docs/tech-stack.svg" alt="Tech Stack - Python, Generative AI, JavaScript, HTML5, CSS3, Git, GitHub, VS Code, Antigravity, LLMs" width="100%" />
+  <img src="docs/tech-stack.svg" alt="Tech Stack - Python, C, C++, Java, JavaScript, HTML5, CSS3, Generative AI, Git, GitHub, VS Code, Antigravity, LLMs" width="100%" />
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@
 <table align="center">
   <tr>
     <td align="center" width="52%">
-      <a href="https://duttaranit135-cmyk.github.io/duttaranit135-cmyk/">
+      <a href="https://htmlpreview.github.io/?https://github.com/duttaranit135-cmyk/duttaranit135-cmyk/blob/main/docs/index.html">
         <img src="docs/dino-preview.svg" alt="Animated pixel dinosaur running past a cactus" width="420" />
       </a>
     </td>
@@ -53,7 +53,7 @@
         <li><strong>Progress &amp; Audio:</strong> Local high-score storage &amp; synthesized sound effects</li>
       </ul>
       <p>
-        <a href="https://duttaranit135-cmyk.github.io/duttaranit135-cmyk/"><img src="https://img.shields.io/badge/Dino%20Run-%E2%96%B6%20Play%20Now-0F172A?style=for-the-badge&labelColor=16875C" alt="Play Dino Run" /></a>
+        <a href="https://htmlpreview.github.io/?https://github.com/duttaranit135-cmyk/duttaranit135-cmyk/blob/main/docs/index.html"><img src="https://img.shields.io/badge/Dino%20Run-%E2%96%B6%20Play%20Now-0F172A?style=for-the-badge&labelColor=16875C" alt="Play Dino Run" /></a>
       </p>
     </td>
   </tr>

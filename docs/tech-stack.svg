@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="stack-title stack-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-labelledby="stack-title stack-desc">
   <title id="stack-title">Tech Stack and Tools</title>
-  <desc id="stack-desc">Glassmorphic frame showcasing Ranit Dutta's core languages, AI focus, and developer tools.</desc>
+  <desc id="stack-desc">Glassmorphic frame showcasing Ranit Dutta's languages (Python, C, C++, Java, JavaScript, HTML5, CSS3, Generative AI) and tools.</desc>
   <defs>
     <linearGradient id="bg-s" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070D19" />
@@ -28,67 +28,83 @@
     </filter>
 
     <clipPath id="clip-s">
-      <rect x="0" y="0" width="900" height="190" rx="20" />
+      <rect x="0" y="0" width="900" height="240" rx="20" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#clip-s)">
-    <rect width="900" height="190" fill="url(#bg-s)" />
-    <circle cx="450" cy="95" r="170" fill="url(#glow-s)" filter="url(#blur-s)" />
-    <rect x="0.75" y="0.75" width="898.5" height="188.5" rx="20" fill="none" stroke="url(#border-s)" stroke-width="1.4" />
+    <rect width="900" height="240" fill="url(#bg-s)" />
+    <circle cx="450" cy="120" r="190" fill="url(#glow-s)" filter="url(#blur-s)" />
+    <rect x="0.75" y="0.75" width="898.5" height="238.5" rx="20" fill="none" stroke="url(#border-s)" stroke-width="1.4" />
 
-    <!-- Row 1: Core & Languages -->
-    <text x="34" y="42" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+    <!-- Section 1: Languages & AI -->
+    <text x="34" y="38" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
       LANGUAGES &amp; AI
     </text>
 
-    <g font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">
-      <rect x="34" y="54" width="144" height="38" rx="12" fill="url(#glass-s)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.1" />
-      <circle cx="56" cy="73" r="4.5" fill="#38BDF8" />
-      <text x="114" y="78" fill="#F8FAFC">Python</text>
+    <!-- Row 1a: Python, C, C++, Java (4 pills: width 196 each, gap 16 -> 34 + 4*196 + 3*16 = 866) -->
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">
+      <rect x="34" y="50" width="196" height="38" rx="12" fill="url(#glass-s)" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.1" />
+      <circle cx="60" cy="69" r="4.5" fill="#38BDF8" />
+      <text x="138" y="74" fill="#F8FAFC">Python</text>
 
-      <rect x="194" y="54" width="176" height="38" rx="12" fill="url(#glass-s)" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.1" />
-      <circle cx="216" cy="73" r="4.5" fill="#818CF8" />
-      <text x="290" y="78" fill="#F8FAFC">Generative AI</text>
+      <rect x="246" y="50" width="196" height="38" rx="12" fill="url(#glass-s)" stroke="#60A5FA" stroke-opacity="0.48" stroke-width="1.1" />
+      <circle cx="272" cy="69" r="4.5" fill="#60A5FA" />
+      <text x="350" y="74" fill="#F8FAFC">C</text>
 
-      <rect x="386" y="54" width="154" height="38" rx="12" fill="url(#glass-s)" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.1" />
-      <circle cx="408" cy="73" r="4.5" fill="#FBBF24" />
-      <text x="470" y="78" fill="#F8FAFC">JavaScript</text>
+      <rect x="458" y="50" width="196" height="38" rx="12" fill="url(#glass-s)" stroke="#818CF8" stroke-opacity="0.48" stroke-width="1.1" />
+      <circle cx="484" cy="69" r="4.5" fill="#818CF8" />
+      <text x="562" y="74" fill="#F8FAFC">C++</text>
 
-      <rect x="556" y="54" width="144" height="38" rx="12" fill="url(#glass-s)" stroke="#FB923C" stroke-opacity="0.45" stroke-width="1.1" />
-      <circle cx="578" cy="73" r="4.5" fill="#FB923C" />
-      <text x="635" y="78" fill="#F8FAFC">HTML5</text>
-
-      <rect x="716" y="54" width="150" height="38" rx="12" fill="url(#glass-s)" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.1" />
-      <circle cx="738" cy="73" r="4.5" fill="#60A5FA" />
-      <text x="798" y="78" fill="#F8FAFC">CSS3</text>
+      <rect x="670" y="50" width="196" height="38" rx="12" fill="url(#glass-s)" stroke="#F87171" stroke-opacity="0.48" stroke-width="1.1" />
+      <circle cx="696" cy="69" r="4.5" fill="#F87171" />
+      <text x="774" y="74" fill="#F8FAFC">Java</text>
     </g>
 
-    <!-- Row 2: Tools & Platforms -->
-    <text x="34" y="122" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+    <!-- Row 1b: JavaScript, HTML5, CSS3, Generative AI -->
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">
+      <rect x="34" y="100" width="196" height="38" rx="12" fill="url(#glass-s)" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.1" />
+      <circle cx="60" cy="119" r="4.5" fill="#FBBF24" />
+      <text x="138" y="124" fill="#F8FAFC">JavaScript</text>
+
+      <rect x="246" y="100" width="196" height="38" rx="12" fill="url(#glass-s)" stroke="#FB923C" stroke-opacity="0.45" stroke-width="1.1" />
+      <circle cx="272" cy="119" r="4.5" fill="#FB923C" />
+      <text x="350" y="124" fill="#F8FAFC">HTML5</text>
+
+      <rect x="458" y="100" width="196" height="38" rx="12" fill="url(#glass-s)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.1" />
+      <circle cx="484" cy="119" r="4.5" fill="#38BDF8" />
+      <text x="562" y="124" fill="#F8FAFC">CSS3</text>
+
+      <rect x="670" y="100" width="196" height="38" rx="12" fill="url(#glass-s)" stroke="#A78BFA" stroke-opacity="0.48" stroke-width="1.1" />
+      <circle cx="696" cy="119" r="4.5" fill="#A78BFA" />
+      <text x="774" y="124" fill="#F8FAFC">Generative AI</text>
+    </g>
+
+    <!-- Section 2: Tools & Workflow -->
+    <text x="34" y="168" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
       TOOLS &amp; WORKFLOW
     </text>
 
     <g font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">
-      <rect x="34" y="134" width="144" height="38" rx="12" fill="url(#glass-s)" stroke="#F97316" stroke-opacity="0.42" stroke-width="1.1" />
-      <circle cx="56" cy="153" r="4.5" fill="#F97316" />
-      <text x="114" y="158" fill="#F8FAFC">Git</text>
+      <rect x="34" y="180" width="144" height="38" rx="12" fill="url(#glass-s)" stroke="#F97316" stroke-opacity="0.42" stroke-width="1.1" />
+      <circle cx="56" cy="199" r="4.5" fill="#F97316" />
+      <text x="114" y="204" fill="#F8FAFC">Git</text>
 
-      <rect x="194" y="134" width="160" height="38" rx="12" fill="url(#glass-s)" stroke="#E2E8F0" stroke-opacity="0.35" stroke-width="1.1" />
-      <circle cx="216" cy="153" r="4.5" fill="#E2E8F0" />
-      <text x="282" y="158" fill="#F8FAFC">GitHub</text>
+      <rect x="194" y="180" width="160" height="38" rx="12" fill="url(#glass-s)" stroke="#E2E8F0" stroke-opacity="0.35" stroke-width="1.1" />
+      <circle cx="216" cy="199" r="4.5" fill="#E2E8F0" />
+      <text x="282" y="204" fill="#F8FAFC">GitHub</text>
 
-      <rect x="370" y="134" width="170" height="38" rx="12" fill="url(#glass-s)" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.1" />
-      <circle cx="392" cy="153" r="4.5" fill="#38BDF8" />
-      <text x="462" y="158" fill="#F8FAFC">VS Code</text>
+      <rect x="370" y="180" width="170" height="38" rx="12" fill="url(#glass-s)" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.1" />
+      <circle cx="392" cy="199" r="4.5" fill="#38BDF8" />
+      <text x="462" y="204" fill="#F8FAFC">VS Code</text>
 
-      <rect x="556" y="134" width="164" height="38" rx="12" fill="url(#glass-s)" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.1" />
-      <circle cx="578" cy="153" r="4.5" fill="#A78BFA" />
-      <text x="646" y="158" fill="#F8FAFC">Antigravity</text>
+      <rect x="556" y="180" width="164" height="38" rx="12" fill="url(#glass-s)" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.1" />
+      <circle cx="578" cy="199" r="4.5" fill="#A78BFA" />
+      <text x="646" y="204" fill="#F8FAFC">Antigravity</text>
 
-      <rect x="736" y="134" width="130" height="38" rx="12" fill="url(#glass-s)" stroke="#2DD4BF" stroke-opacity="0.42" stroke-width="1.1" />
-      <circle cx="758" cy="153" r="4.5" fill="#2DD4BF" />
-      <text x="808" y="158" fill="#F8FAFC">LLMs</text>
+      <rect x="736" y="180" width="130" height="38" rx="12" fill="url(#glass-s)" stroke="#2DD4BF" stroke-opacity="0.42" stroke-width="1.1" />
+      <circle cx="758" cy="199" r="4.5" fill="#2DD4BF" />
+      <text x="808" y="204" fill="#F8FAFC">LLMs</text>
     </g>
   </g>
 </svg>
