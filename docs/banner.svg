@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="banner-title banner-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" shape-rendering="geometricPrecision" role="img" aria-labelledby="banner-title banner-desc">
   <title id="banner-title">Ranit Dutta - Python Developer &amp; Gen AI Learner</title>
   <desc id="banner-desc">Dark glass-frame banner with glowing cyan and indigo aura for Ranit Dutta.</desc>
   <defs>
