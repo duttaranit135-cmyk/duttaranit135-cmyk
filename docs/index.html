@@ -595,7 +595,7 @@
         if (event.repeat && event.key === ' ') return;
         if (event.key === ' ' || event.key === 'ArrowUp' || event.key.toLowerCase() === 'w') jump();
         if (event.key === 'ArrowDown' || event.key.toLowerCase() === 's') duck(true);
-        if (event.key.toLowerCase() === 'p' && !event.repeat) togglePause();
+        if ((event.key.toLowerCase() === 'p' || event.key === 'Escape') && !event.repeat) togglePause();
       });
 
       window.addEventListener('keyup', event => {
