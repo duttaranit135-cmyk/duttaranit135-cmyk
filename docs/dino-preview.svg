@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" shape-rendering="geometricPrecision" role="img" aria-labelledby="title desc">
   <title id="title">Dino Run</title>
   <desc id="desc">An animated pixel dinosaur runs across a glowing horizon toward a cactus inside a dark glass frame.</desc>
   <defs>
