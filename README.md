@@ -53,7 +53,7 @@
         <li><strong>Progress &amp; Audio:</strong> Local high-score storage &amp; synthesized sound effects</li>
       </ul>
       <p>
-        <a href="https://htmlpreview.github.io/?https://github.com/duttaranit135-cmyk/duttaranit135-cmyk/blob/main/docs/index.html"><img src="https://img.shields.io/badge/Dino%20Run-%E2%96%B6%20Play%20Now-0F172A?style=for-the-badge&labelColor=16875C" alt="Play Dino Run" /></a>
+        <a href="https://htmlpreview.github.io/?https://github.com/duttaranit135-cmyk/duttaranit135-cmyk/blob/main/docs/index.html" title="Play Dino Run in your browser"><img src="https://img.shields.io/badge/Dino%20Run-%E2%96%B6%20Play%20Now-0F172A?style=for-the-badge&labelColor=16875C" alt="Play Dino Run" /></a>
       </p>
     </td>
   </tr>
@@ -86,10 +86,10 @@
 <h2 align="center">Connect With Me</h2>
 
 <p align="center">
-  <a href="mailto:duttaranit135@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20Hello-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=1E293B" /></a>
-  <a href="https://www.facebook.com/ranit.dutta.3990"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-Connect-0F172A?style=for-the-badge&logo=facebook&logoColor=60A5FA&labelColor=1E293B" /></a>
-  <a href="https://github.com/duttaranit135-cmyk"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=1E293B" /></a>
-  <a href="https://www.linkedin.com/in/ranit-dutta-910368380/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=1E293B" /></a>
+  <a href="mailto:duttaranit135@gmail.com" title="Send Email"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20Hello-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=1E293B" /></a>
+  <a href="https://www.facebook.com/ranit.dutta.3990" title="Connect on Facebook"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-Connect-0F172A?style=for-the-badge&logo=facebook&logoColor=60A5FA&labelColor=1E293B" /></a>
+  <a href="https://github.com/duttaranit135-cmyk" title="Follow on GitHub"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=1E293B" /></a>
+  <a href="https://www.linkedin.com/in/ranit-dutta-910368380/" title="Connect on LinkedIn"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=1E293B" /></a>
 </p>
 
 <p align="center">
