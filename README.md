@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="mailto:duttaranit135@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-duttaranit135%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=1E293B" /></a>
-  <a href="https://www.facebook.com/ranit.dutta.3990"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-Ranit%20Dutta-0F172A?style=for-the-badge&logo=facebook&logoColor=60A5FA&labelColor=1E293B" /></a>
-  <a href="https://github.com/duttaranit135-cmyk"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-duttaranit135--cmyk-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=1E293B" /></a>
-  <a href="https://www.linkedin.com/in/ranit-dutta-910368380/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ranit%20Dutta-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=1E293B" /></a>
+  <a href="mailto:duttaranit135@gmail.com" title="Email Ranit Dutta"><img alt="Email" src="https://img.shields.io/badge/Email-duttaranit135%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=1E293B" /></a>
+  <a href="https://www.facebook.com/ranit.dutta.3990" title="Facebook Profile"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-Ranit%20Dutta-0F172A?style=for-the-badge&logo=facebook&logoColor=60A5FA&labelColor=1E293B" /></a>
+  <a href="https://github.com/duttaranit135-cmyk" title="GitHub Profile"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-duttaranit135--cmyk-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=1E293B" /></a>
+  <a href="https://www.linkedin.com/in/ranit-dutta-910368380/" title="LinkedIn Profile"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ranit%20Dutta-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=1E293B" /></a>
 </p>
 
 <p align="center">
